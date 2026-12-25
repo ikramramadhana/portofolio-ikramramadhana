@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ikram Ramadhana – Web Developer & CS Student</title>
+  <title>Ikram Ramadhana – Web Developer & Informatics Student</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
@@ -230,7 +230,55 @@
       .repos-grid{grid-template-columns:1fr}
       .hero-badge{left:0}
     }
+  
+    /* ===== DESAIN BARU ===== */
+
+:root{
+  --bg:#0f1512; --surface:#161e1a; --surface2:#1e2823;
+  --border:#2b3831; --text:#eef3ea; --dim:#a9b8ae; --dimmer:#7f9085;
+  --accent:#c8f542; --accent2:#4fbf9a; --r:18px;
+}
+body{font-family:'Instrument Sans',sans-serif}
+body::before,#hero::before,#hero::after{display:none}
+h1,h2,h3,.nav-logo,.work-card h3{font-family:'Bricolage Grotesque',sans-serif!important}
+h1{font-size:clamp(2.8rem,6vw,4.8rem);letter-spacing:-.035em}
+h1 em{color:inherit;background:linear-gradient(transparent 68%,rgba(200,245,66,.35) 68%)}
+.section-label{display:none}
+h2{font-size:clamp(2rem,4vw,3rem)}
+h3{text-transform:none;letter-spacing:0}
+section{padding:6rem 0}
+.hero-photo{animation:none;filter:none}
+.hero-img-wrap::before{background:var(--accent);opacity:1;inset:14px -14px -14px 14px}
+
+/* Proyek: satu unggulan lebar, sisanya dua kolom */
+.work-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}
+.work-card,.work-card.rev{display:flex;flex-direction:column;direction:ltr}
+.work-card .work-img{order:-1;aspect-ratio:16/10;min-height:0;border-bottom:1px solid var(--border)}
+.work-card .work-img img{width:100%;height:100%;min-height:0;object-fit:cover;object-position:top}
+.work-info{flex:1;justify-content:flex-start;padding:1.5rem}
+.work-card h3{font-size:1.5rem}
+.work-pill,.work-meta{text-transform:none;letter-spacing:0;margin-bottom:.5rem}
+.work-meta{color:var(--accent2);font-size:.85rem}
+.work-links{margin-top:auto}
+.work-card:hover{transform:none;box-shadow:none;border-color:var(--accent)}
+.work-card:hover .work-img img{transform:none}
+.work-grid>.work-card:first-child{grid-column:1/-1;display:grid;grid-template-columns:1.3fr 1fr}
+.work-grid>.work-card:first-child .work-img{aspect-ratio:auto;min-height:340px;border:0}
+.work-grid>.work-card:first-child .work-info{justify-content:center;padding:2.25rem}
+
+/* Daftar repo disembunyikan, cukup tombol GitHub */
+.other-title,.repos-grid{display:none!important}
+
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+@media(max-width:760px){
+  .work-grid{grid-template-columns:1fr}
+  .work-grid>.work-card:first-child{display:flex}
+  .work-grid>.work-card:first-child .work-img{min-height:0;aspect-ratio:16/10}
+}
+
   </style>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap">
 </head>
 <body>
 
@@ -251,16 +299,9 @@
   <div class="container" style="display:contents">
     <div class="hero-text container" style="padding-right:0">
       <div class="hero-tag">Available for opportunities</div>
-      <h1>Building <em>smart</em> &amp; useful web things.</h1>
-      <p class="hero-sub">CS student at Universitas Syiah Kuala, Banda Aceh.</p>
-      <div class="hero-roles">
-        <span class="role-chip web">Web Developer</span>
-        <span class="role-chip web">Python</span>
-        <span class="role-chip data">Data Mining</span>
-        <span class="role-chip net">Networking</span>
-        <span class="role-chip ai">AI / ML / CV</span>
-        <span class="role-chip mkt">TikTok Affiliate</span>
-      </div>
+      <h1>Hi, I’m <em>Ikram</em>. I build web and AI projects.</h1>
+      <p class="hero-sub">Informatics student at Universitas Syiah Kuala, Banda Aceh.</p>
+      <p class="hero-sub" style="margin-bottom:2rem">Mostly Python and JavaScript. I also run a TikTok affiliate account.</p>
       <div class="hero-actions">
         <a href="#work" class="btn btn-primary">See my work ↓</a>
         <a href="https://github.com/ikramramadhana" target="_blank" class="btn btn-ghost">GitHub →</a>
@@ -285,7 +326,7 @@
     <h2>Who I am</h2>
     <div class="about-grid">
       <div class="about-text reveal">
-        <p>I'm <strong>Muhammad Ikram Ramadhana Friyan</strong> — CS student at Universitas Syiah Kuala (Informatics, 2023). I work across <strong>web development</strong>, <strong>computer networking</strong>, <strong>data mining</strong>, <strong>machine learning &amp; AI</strong>, and <strong>computer vision</strong>.</p>
+        <p>I'm <strong>Muhammad Ikram Ramadhana Friyan</strong> — Informatics student at Universitas Syiah Kuala (Informatics, 2023). I work across <strong>web development</strong>, <strong>computer networking</strong>, <strong>data mining</strong>, <strong>machine learning &amp; AI</strong>, and <strong>computer vision</strong>.</p>
         <p>I've built finance web apps, explored data clustering &amp; classification, worked with MikroTik for networking labs, studied computer vision (Viskom UAS), and built voice-based AI systems. On the side I run a <strong>TikTok affiliate</strong> account promoting everyday products.</p>
         <p>Outside of code: football, movies, cryptography, and deep learning research.</p>
       </div>
@@ -444,7 +485,6 @@
         </div>
         <div class="work-img"><img src="codeswitching.png" alt="Code-Switching Speech-to-Speech"></div>
       </div>
-      </div>
 
       <!-- ObatFinder / Project PBW -->
       <div class="work-card rev reveal">
@@ -498,10 +538,8 @@
     <div class="ai-layout reveal">
       <!-- Skill Network -->
       <div class="net-wrap">
-        <div class="net-title">Skill network map</div>
-        <div class="skill-network" id="snet">
-          <canvas id="net-c"></canvas>
-        </div>
+        <div class="net-title">Skill map</div>
+        <svg viewBox="0 0 440 400" width="100%" role="img" aria-label="Skill map: web, AI, data, network, and TikTok affiliate" style="display:block;font:600 12px 'Instrument Sans',sans-serif"><line x1="220" y1="200" x2="220" y2="372" stroke="#ef9f27" stroke-opacity=".55" stroke-width="1.5"/><line x1="220" y1="200" x2="150" y2="150" stroke="#a89bff" stroke-opacity=".55" stroke-width="1.5"/><line x1="150" y1="150" x2="140" y2="30" stroke="#a89bff" stroke-opacity=".55" stroke-width="1.5"/><line x1="150" y1="150" x2="140" y2="66" stroke="#a89bff" stroke-opacity=".55" stroke-width="1.5"/><line x1="150" y1="150" x2="140" y2="102" stroke="#a89bff" stroke-opacity=".55" stroke-width="1.5"/><line x1="220" y1="200" x2="290" y2="150" stroke="#c8f542" stroke-opacity=".55" stroke-width="1.5"/><line x1="290" y1="150" x2="300" y2="30" stroke="#c8f542" stroke-opacity=".55" stroke-width="1.5"/><line x1="290" y1="150" x2="300" y2="66" stroke="#c8f542" stroke-opacity=".55" stroke-width="1.5"/><line x1="290" y1="150" x2="300" y2="102" stroke="#c8f542" stroke-opacity=".55" stroke-width="1.5"/><line x1="220" y1="200" x2="150" y2="250" stroke="#f0997b" stroke-opacity=".55" stroke-width="1.5"/><line x1="150" y1="250" x2="140" y2="298" stroke="#f0997b" stroke-opacity=".55" stroke-width="1.5"/><line x1="150" y1="250" x2="140" y2="334" stroke="#f0997b" stroke-opacity=".55" stroke-width="1.5"/><line x1="220" y1="200" x2="290" y2="250" stroke="#5dcaa5" stroke-opacity=".55" stroke-width="1.5"/><line x1="290" y1="250" x2="300" y2="298" stroke="#5dcaa5" stroke-opacity=".55" stroke-width="1.5"/><line x1="290" y1="250" x2="300" y2="334" stroke="#5dcaa5" stroke-opacity=".55" stroke-width="1.5"/><rect x="16.0" y="16" width="124" height="28" rx="14" fill="#161e1a" stroke="#a89bff"/><text x="78" y="34.5" text-anchor="middle" fill="#eef3ea">HTML, CSS, JS</text><rect x="16.0" y="52" width="124" height="28" rx="14" fill="#161e1a" stroke="#a89bff"/><text x="78" y="70.5" text-anchor="middle" fill="#eef3ea">Java</text><rect x="16.0" y="88" width="124" height="28" rx="14" fill="#161e1a" stroke="#a89bff"/><text x="78" y="106.5" text-anchor="middle" fill="#eef3ea">PHP / Laravel</text><rect x="110.0" y="136" width="80" height="28" rx="14" fill="#a89bff" stroke="#a89bff"/><text x="150" y="154.5" text-anchor="middle" fill="#0f1512">Web</text><rect x="300.0" y="16" width="124" height="28" rx="14" fill="#161e1a" stroke="#c8f542"/><text x="362" y="34.5" text-anchor="middle" fill="#eef3ea">Python</text><rect x="300.0" y="52" width="124" height="28" rx="14" fill="#161e1a" stroke="#c8f542"/><text x="362" y="70.5" text-anchor="middle" fill="#eef3ea">Machine Learning</text><rect x="300.0" y="88" width="124" height="28" rx="14" fill="#161e1a" stroke="#c8f542"/><text x="362" y="106.5" text-anchor="middle" fill="#eef3ea">Computer Vision</text><rect x="250.0" y="136" width="80" height="28" rx="14" fill="#c8f542" stroke="#c8f542"/><text x="290" y="154.5" text-anchor="middle" fill="#0f1512">AI</text><rect x="16.0" y="284" width="124" height="28" rx="14" fill="#161e1a" stroke="#f0997b"/><text x="78" y="302.5" text-anchor="middle" fill="#eef3ea">Data Mining</text><rect x="16.0" y="320" width="124" height="28" rx="14" fill="#161e1a" stroke="#f0997b"/><text x="78" y="338.5" text-anchor="middle" fill="#eef3ea">Data Analysis</text><rect x="110.0" y="236" width="80" height="28" rx="14" fill="#f0997b" stroke="#f0997b"/><text x="150" y="254.5" text-anchor="middle" fill="#0f1512">Data</text><rect x="300.0" y="284" width="124" height="28" rx="14" fill="#161e1a" stroke="#5dcaa5"/><text x="362" y="302.5" text-anchor="middle" fill="#eef3ea">MikroTik</text><rect x="300.0" y="320" width="124" height="28" rx="14" fill="#161e1a" stroke="#5dcaa5"/><text x="362" y="338.5" text-anchor="middle" fill="#eef3ea">Cryptography</text><rect x="250.0" y="236" width="80" height="28" rx="14" fill="#5dcaa5" stroke="#5dcaa5"/><text x="290" y="254.5" text-anchor="middle" fill="#0f1512">Network</text><rect x="186.0" y="186" width="68" height="28" rx="14" fill="#eef3ea" stroke="#eef3ea"/><text x="220" y="204.5" text-anchor="middle" fill="#0f1512">MIRF</text><rect x="158.0" y="358" width="124" height="28" rx="14" fill="#161e1a" stroke="#ef9f27"/><text x="220" y="376.5" text-anchor="middle" fill="#eef3ea">TikTok Affiliate</text></svg>
       </div>
 
       <!-- Chat -->
@@ -557,7 +595,7 @@
 
 <footer>
   <div class="container">
-    <p>© 2025 Muhammad Ikram Ramadhana Friyan</p>
+    <p>© 2026 Muhammad Ikram Ramadhana Friyan</p>
     <a href="https://github.com/ikramramadhana" target="_blank">GitHub ↗</a>
   </div>
 </footer>
@@ -572,58 +610,6 @@ const io = new IntersectionObserver(e => e.forEach(x => {
   if (x.isIntersecting) { x.target.classList.add('revealed'); io.unobserve(x.target); }
 }), { threshold: 0.08 });
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-
-// ── SKILL NETWORK ──
-(function () {
-  const nodes = [
-    { l: 'Ikram',           x: .50, y: .50, c: 'core' },
-    { l: 'HTML/CSS',        x: .18, y: .20, c: 'web'  },
-    { l: 'JavaScript',      x: .35, y: .10, c: 'web'  },
-    { l: 'Java',            x: .70, y: .12, c: 'web'  },
-    { l: 'PHP/Laravel',     x: .82, y: .30, c: 'web'  },
-    { l: 'Web Dev',         x: .12, y: .48, c: 'web'  },
-    { l: 'Networking',      x: .88, y: .52, c: 'net'  },
-    { l: 'MikroTik',        x: .80, y: .72, c: 'net'  },
-    { l: 'Data Mining',     x: .55, y: .88, c: 'data' },
-    { l: 'Data Analysis',   x: .28, y: .88, c: 'data' },
-    { l: 'Machine Learning',x: .18, y: .68, c: 'ai'   },
-    { l: 'Computer Vision', x: .36, y: .78, c: 'ai'   },
-    { l: 'TikTok Aff.',     x: .72, y: .88, c: 'mkt'  },
-  ];
-  const edges = [
-    [0,1],[0,2],[0,3],[0,4],[0,5],[0,6],[0,8],[0,10],[0,12],
-    [1,2],[1,5],[2,3],[3,4],[6,7],[8,9],[8,11],[10,11],[10,9]
-  ];
-  const wrap = document.getElementById('snet');
-  const canvas = document.getElementById('net-c');
-
-  function draw() {
-    const W = wrap.offsetWidth, H = wrap.offsetHeight;
-    canvas.width = W; canvas.height = H;
-    const ctx = canvas.getContext('2d');
-    ctx.clearRect(0, 0, W, H);
-    edges.forEach(([a, b]) => {
-      ctx.beginPath();
-      ctx.moveTo(nodes[a].x * W, nodes[a].y * H);
-      ctx.lineTo(nodes[b].x * W, nodes[b].y * H);
-      ctx.strokeStyle = 'rgba(255,255,255,0.055)';
-      ctx.lineWidth = 1;
-      ctx.stroke();
-    });
-  }
-
-  nodes.forEach(n => {
-    const el = document.createElement('div');
-    el.className = 's-node ' + n.c;
-    el.textContent = n.l;
-    el.style.left = (n.x * 100) + '%';
-    el.style.top  = (n.y * 100) + '%';
-    wrap.appendChild(el);
-  });
-
-  draw();
-  window.addEventListener('resize', draw);
-})();
 
 // ── CHAT (Gemini via proxy) ──
 const history = [];
