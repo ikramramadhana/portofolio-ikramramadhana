@@ -277,7 +277,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
   .work-grid>.work-card:first-child .work-img{min-height:0;aspect-ratio:16/10}
 }
 
-    footer{padding-bottom:6rem}
   </style>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap">
 </head>
@@ -588,6 +587,14 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
   </div>
 </section>
 
+<!-- REQUEST CV -->
+<div class="container" style="padding-bottom:5rem">
+  <div style="display:flex;flex-direction:column;align-items:center;gap:1rem;padding:2.5rem;background:var(--surface);border:1px solid var(--border);border-radius:var(--r);text-align:center">
+    <p style="color:var(--dim);font-size:.95rem;max-width:420px">Interested in my background? My CV is available on request.</p>
+    <button type="button" class="btn btn-ghost" onclick="document.getElementById('cv-dialog').showModal()">Request my CV →</button>
+  </div>
+</div>
+
 <!-- CONTACT -->
 <section id="contact">
   <div class="container">
@@ -611,8 +618,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
     <a href="https://github.com/ikramramadhana" target="_blank">GitHub ↗</a>
   </div>
 </footer>
-
-<button type="button" class="btn btn-primary" style="position:fixed;right:1.25rem;bottom:calc(1.25rem + env(safe-area-inset-bottom,0px));z-index:90;padding:.9rem 1.5rem;font-size:1rem;box-shadow:0 8px 24px rgba(0,0,0,.45)" onclick="document.getElementById('cv-dialog').showModal()">📄 Request CV</button>
 
 <dialog id="cv-dialog" aria-labelledby="cv-title" style="margin:auto;width:min(92vw,420px);padding:1.75rem;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:var(--r)">
   <h2 id="cv-title" style="font-size:1.5rem">Request my CV</h2>
