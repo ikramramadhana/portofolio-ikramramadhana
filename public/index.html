@@ -304,7 +304,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
       <p class="hero-sub" style="margin-bottom:2rem">Mostly Python and JavaScript. I also run a TikTok affiliate account.</p>
       <div class="hero-actions">
         <a href="#work" class="btn btn-primary">See my work ↓</a>
-        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=ikramramadhana.mirf@gmail.com&amp;su=CV%20request&amp;body=Hi%20Ikram%2C%0A%0AMay%20I%20have%20a%20copy%20of%20your%20CV%3F%0A%0AName%3A%0ACompany%20or%20organization%3A%0APurpose%3A" target="_blank" rel="noopener" class="btn btn-ghost">Request CV</a>
+        <button type="button" class="btn btn-ghost" onclick="document.getElementById('cv-dialog').showModal()">Request CV</button>
         <a href="https://github.com/ikramramadhana" target="_blank" class="btn btn-ghost">GitHub →</a>
       </div>
     </div>
@@ -611,6 +611,17 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
     <a href="https://github.com/ikramramadhana" target="_blank">GitHub ↗</a>
   </div>
 </footer>
+
+<dialog id="cv-dialog" aria-labelledby="cv-title" style="margin:auto;width:min(92vw,420px);padding:1.75rem;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:var(--r)">
+  <h2 id="cv-title" style="font-size:1.5rem">Request my CV</h2>
+  <p style="color:var(--dim);margin-bottom:.75rem">My CV contains personal information, so I don’t publish it here. Send me an email and I’ll reply with the CV after reviewing your request.</p>
+  <p style="margin-bottom:1.25rem;font-weight:600;overflow-wrap:anywhere">ikramramadhana.mirf@gmail.com</p>
+  <div style="display:flex;gap:.6rem;flex-wrap:wrap">
+    <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=ikramramadhana.mirf@gmail.com&amp;su=CV%20request&amp;body=Hi%20Ikram%2C%0A%0AMay%20I%20have%20a%20copy%20of%20your%20CV%3F%0A%0AName%3A%0ACompany%20or%20organization%3A%0APurpose%3A" target="_blank" rel="noopener" class="btn btn-primary">Open Gmail</a>
+    <button type="button" class="btn btn-ghost" onclick="const b=this;navigator.clipboard.writeText('ikramramadhana.mirf@gmail.com').then(()=>b.textContent='Copied').catch(()=>b.textContent='Copy failed')">Copy email</button>
+    <button type="button" class="btn btn-ghost" onclick="this.closest('dialog').close()">Close</button>
+  </div>
+</dialog>
 
 <script>
 // Nav scroll
